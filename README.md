@@ -9,7 +9,7 @@
 
 ## Sobre
 
-Estudo Engenharia de Software na **UniCesumar** (conclusão prevista para jul/2028) e desenvolvo APIs REST com **ASP.NET Core**, **Entity Framework Core** e **SQL Server**. Meus projetos têm autenticação JWT, testes automatizados, Docker e CI.
+Estudo Engenharia de Software na **UniCesumar** e desenvolvo APIs REST com **ASP.NET Core**, **Entity Framework Core** e **SQL Server**. Meus projetos têm autenticação JWT, testes automatizados, Docker e CI.
 
 - 📍 Valença – BA
 - 🔍 Buscando estágio em desenvolvimento Back-End .NET (remoto)
